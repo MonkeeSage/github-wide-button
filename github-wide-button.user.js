@@ -4,7 +4,8 @@
 // @description Adds a button to the GitHub header that toggles the Wide GitHub userscript on and off.
 // @author      MonkeeSage
 // @license     MIT; https://raw.githubusercontent.com/MonkeeSage/github-wide-button/main/LICENSE
-// @version     1.0.1
+// @version     1.0.2
+// @icon        https://raw.githubusercontent.com/MonkeeSage/github-wide-button/main/icons/icon.png
 // @homepageURL https://github.com/MonkeeSage/github-wide-button
 // @supportURL  https://github.com/MonkeeSage/github-wide-button/issues
 // @updateURL   https://raw.githubusercontent.com/MonkeeSage/github-wide-button/main/github-wide-button.user.js
